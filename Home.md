@@ -9,7 +9,7 @@ https://medium.com/jameslearningnote/%E8%B3%87%E6%96%99%E5%88%86%E6%9E%90-%E6%A9
 https://repo.anaconda.com/archive/Anaconda3-2020.07-Windows-x86_64.exe
 
 Result:
-Python 3.8.3 (default, Jul  2 2020, 17:30:36) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32
+Python 3.8.3 (default, Jul  2 2020, 17:30:36) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32<br>
 Spyder 4.1.4 
 
 
