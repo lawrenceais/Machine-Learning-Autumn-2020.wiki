@@ -8,3 +8,5 @@ Google Drive Python Quickstart  ([link](https://developers.google.com/drive/api/
 
 2) Install Google module
 pip3 install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+3) Python Code
