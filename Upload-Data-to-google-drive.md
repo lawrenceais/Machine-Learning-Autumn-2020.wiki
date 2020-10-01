@@ -1,5 +1,8 @@
 
+https://www.thepythoncode.com/article/using-google-drive--api-in-python
 
+# 
+_The following method is not working well  (2020-10-01)_ <br>
 https://markteaching.com/google-drive-upload/
 
 1) Get Google Drive API
