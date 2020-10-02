@@ -1,0 +1,3 @@
+The internet is an absolutely massive source of data. Unfortunately, the vast majority if it isn’t available in conveniently organized CSV files for download and analysis. If you want to capture data from many websites, you’ll need to try web scraping.
+
+https://www.dataquest.io/blog/web-scraping-tutorial-python/
